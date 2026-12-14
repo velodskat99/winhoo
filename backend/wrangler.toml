@@ -1,0 +1,32 @@
+name = "wind-streaks"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Providers are tried in this order; ones without credentials are skipped.
+PROVIDER_ORDER = "weatherkit,openmeteo"
+OPENMETEO_MODEL = "best_match"
+CACHE_TTL_SECONDS = "600"
+STALE_SECONDS = "7200"
+
+# Comparison mode (optional). CWA station IDs near your usual rides, comma-separated.
+# O-A0003-001 = 10-minute synoptic stations; O-A0001-001 = hourly automatic stations.
+COMPARE_STATIONS = ""
+COMPARE_OPENMETEO_MODELS = "best_match,ecmwf_ifs025"
+CWA_DATASET = "O-A0003-001"
+
+# Secrets: set with `npx wrangler secret put <NAME>`; never put them in this file.
+#   WEATHERKIT_TEAM_ID, WEATHERKIT_SERVICE_ID, WEATHERKIT_KEY_ID,
+#   WEATHERKIT_PRIVATE_KEY   (full text of the AuthKey_XXXX.p8 file)
+#   APP_KEY                  (same value as the data field's "App key" setting)
+#   ADMIN_TOKEN              (protects /v1/compare/export)
+#   CWA_API_KEY              (opendata.cwa.gov.tw authorization code)
+#   OPENMETEO_API_KEY        (only for Open-Meteo's commercial plan)
+
+[triggers]
+crons = ["*/10 * * * *"]
+
+# Comparison storage: run `npx wrangler kv namespace create COMPARE_KV`, then uncomment and paste the id.
+# [[kv_namespaces]]
+# binding = "COMPARE_KV"
+# id = "<paste id here>"

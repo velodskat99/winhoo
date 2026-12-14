@@ -1,0 +1,5 @@
+<properties>
+    <property id="speedUnit" type="number">0</property>
+    <property id="theme" type="number">0</property>
+    <property id="showStreaks" type="boolean">true</property>
+</properties>

@@ -1,0 +1,585 @@
+<settings>
+    <setting propertyKey="@Properties.ftp" title="@Strings.SetFtp">
+        <settingConfig type="numeric" min="0" max="2000" />
+    </setting>
+    <setting propertyKey="@Properties.bar" title="@Strings.SetBar">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.BarHr</listEntry>
+            <listEntry value="1">@Strings.BarPower</listEntry>
+            <listEntry value="2">@Strings.BarSpeed</listEntry>
+            <listEntry value="3">@Strings.BarOff</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.zoneFill" title="@Strings.SetZoneFill">
+        <settingConfig type="boolean" />
+    </setting>
+    <setting propertyKey="@Properties.level" title="@Strings.SetLevel">
+        <settingConfig type="list">
+            <listEntry value="1">@Strings.Level1</listEntry>
+            <listEntry value="2">@Strings.Level2</listEntry>
+            <listEntry value="3">@Strings.Level3</listEntry>
+            <listEntry value="4">@Strings.Level4</listEntry>
+            <listEntry value="5">@Strings.Level5</listEntry>
+            <listEntry value="6">@Strings.Level6</listEntry>
+            <listEntry value="0">@Strings.LevelWind</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.field1" title="@Strings.SetField1">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.field2" title="@Strings.SetField2">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.field3" title="@Strings.SetField3">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.field4" title="@Strings.SetField4">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.field5" title="@Strings.SetField5">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.field6" title="@Strings.SetField6">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.field7" title="@Strings.SetField7">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.field8" title="@Strings.SetField8">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.field9" title="@Strings.SetField9">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.p2level" title="@Strings.SetP2Level">
+        <settingConfig type="list">
+            <listEntry value="1">@Strings.Level1</listEntry>
+            <listEntry value="2">@Strings.Level2</listEntry>
+            <listEntry value="3">@Strings.Level3</listEntry>
+            <listEntry value="4">@Strings.Level4</listEntry>
+            <listEntry value="5">@Strings.Level5</listEntry>
+            <listEntry value="6">@Strings.Level6</listEntry>
+            <listEntry value="0">@Strings.LevelWind</listEntry>
+            <listEntry value="7">@Strings.LevelOff</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.p2field1" title="@Strings.SetP2Field1">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.p2field2" title="@Strings.SetP2Field2">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.p2field3" title="@Strings.SetP2Field3">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.p2field4" title="@Strings.SetP2Field4">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.p2field5" title="@Strings.SetP2Field5">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.p2field6" title="@Strings.SetP2Field6">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.p2field7" title="@Strings.SetP2Field7">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.p2field8" title="@Strings.SetP2Field8">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.p2field9" title="@Strings.SetP2Field9">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FSpeed</listEntry>
+            <listEntry value="2">@Strings.FPower</listEntry>
+            <listEntry value="4">@Strings.FHr</listEntry>
+            <listEntry value="6">@Strings.FCadence</listEntry>
+            <listEntry value="10">@Strings.FGrade</listEntry>
+            <listEntry value="22">@Strings.FGear</listEntry>
+            <listEntry value="13">@Strings.FWind</listEntry>
+            <listEntry value="1">@Strings.FAvgSpeed</listEntry>
+            <listEntry value="3">@Strings.FAvgPower</listEntry>
+            <listEntry value="5">@Strings.FAvgHr</listEntry>
+            <listEntry value="15">@Strings.FLapTime</listEntry>
+            <listEntry value="16">@Strings.FLapPower</listEntry>
+            <listEntry value="17">@Strings.FLapHr</listEntry>
+            <listEntry value="18">@Strings.FNp</listEntry>
+            <listEntry value="19">@Strings.FWkg</listEntry>
+            <listEntry value="23">@Strings.FWork</listEntry>
+            <listEntry value="24">@Strings.FTss</listEntry>
+            <listEntry value="8">@Strings.FTimer</listEntry>
+            <listEntry value="7">@Strings.FDistance</listEntry>
+            <listEntry value="12">@Strings.FClock</listEntry>
+            <listEntry value="20">@Strings.FSunset</listEntry>
+            <listEntry value="9">@Strings.FAscent</listEntry>
+            <listEntry value="11">@Strings.FAltitude</listEntry>
+            <listEntry value="21">@Strings.FBattery</listEntry>
+            <listEntry value="25">@Strings.FDi2</listEntry>
+            <listEntry value="14">@Strings.FNone</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.windStyle" title="@Strings.SetWindStyle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.WindSimple</listEntry>
+            <listEntry value="1">@Strings.WindStreaks</listEntry>
+        </settingConfig>
+    </setting>
+</settings>

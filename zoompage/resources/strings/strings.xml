@@ -1,0 +1,107 @@
+<strings>
+    <string id="AppName">Winhoo</string>
+
+    <!-- Field names: cell labels and setting entries -->
+    <string id="FSpeed">Speed</string>
+    <string id="FAvgSpeed">Avg speed</string>
+    <string id="FPower">Power</string>
+    <string id="FAvgPower">Avg power</string>
+    <string id="FHr">Heart rate</string>
+    <string id="FAvgHr">Avg HR</string>
+    <string id="FCadence">Cadence</string>
+    <string id="FDistance">Distance</string>
+    <string id="FTimer">Timer</string>
+    <string id="FAscent">Ascent</string>
+    <string id="FGrade">Grade</string>
+    <string id="FAltitude">Altitude</string>
+    <string id="FClock">Time (clock)</string>
+    <string id="FWind">Wind</string>
+    <string id="FNone">Blank</string>
+    <string id="FLapTime">Lap time</string>
+    <string id="FLapPower">Lap power</string>
+    <string id="FLapHr">Lap HR</string>
+    <string id="FNp">Normalized power</string>
+    <string id="FWkg">Power to weight</string>
+    <string id="FSunset">Sunset</string>
+    <string id="FBattery">Edge battery</string>
+    <string id="FGear">Gear</string>
+    <string id="FWork">Work (kJ)</string>
+    <string id="FTss">Training stress (TSS)</string>
+    <string id="FDi2">Di2 battery</string>
+
+    <!-- Wind cell -->
+    <string id="Head">Headwind</string>
+    <string id="Tail">Tailwind</string>
+    <string id="Cross">Crosswind</string>
+    <string id="HeadShort">Head</string>
+    <string id="TailShort">Tail</string>
+    <string id="CrossShort">Cross</string>
+    <string id="Calm">Calm</string>
+    <string id="FromLeft">from L</string>
+    <string id="FromRight">from R</string>
+    <string id="Gust">gust</string>
+
+    <!-- Wind page -->
+    <string id="Waiting">Waiting for wind data</string>
+    <string id="StartRiding">Start riding</string>
+    <string id="MinAgo">min ago</string>
+    <string id="JustNow">just now</string>
+
+    <!-- Settings -->
+    <string id="SetField1">Page 1 · Cell 1 (top, full width)</string>
+    <string id="SetField2">Page 1 · Cell 2 (2nd row, left)</string>
+    <string id="SetField3">Page 1 · Cell 3 (2nd row, right)</string>
+    <string id="SetField4">Page 1 · Cell 4 (3rd row, left)</string>
+    <string id="SetField5">Page 1 · Cell 5 (3rd row, right)</string>
+    <string id="SetField6">Page 1 · Cell 6 (4th row, left)</string>
+    <string id="SetField7">Page 1 · Cell 7 (4th row, right)</string>
+    <string id="SetField8">Page 1 · Cell 8 (5th row, left)</string>
+    <string id="SetField9">Page 1 · Cell 9 (5th row, right)</string>
+    <string id="SetLevel">Page 1 layout (number of cells)</string>
+    <string id="Level1">1 cell</string>
+    <string id="Level2">2 cells (stacked)</string>
+    <string id="Level3">3 cells</string>
+    <string id="Level4">5 cells</string>
+    <string id="Level5">7 cells</string>
+    <string id="Level6">9 cells</string>
+    <string id="LevelWind">Wind page (full screen)</string>
+    <string id="SetP2Level">Page 2 layout (number of cells, touch Edges only)</string>
+    <string id="SetP2Field1">Page 2 · Cell 1 (top, full width)</string>
+    <string id="SetP2Field2">Page 2 · Cell 2 (2nd row, left)</string>
+    <string id="SetP2Field3">Page 2 · Cell 3 (2nd row, right)</string>
+    <string id="SetP2Field4">Page 2 · Cell 4 (3rd row, left)</string>
+    <string id="SetP2Field5">Page 2 · Cell 5 (3rd row, right)</string>
+    <string id="SetP2Field6">Page 2 · Cell 6 (4th row, left)</string>
+    <string id="SetP2Field7">Page 2 · Cell 7 (4th row, right)</string>
+    <string id="SetP2Field8">Page 2 · Cell 8 (5th row, left)</string>
+    <string id="SetP2Field9">Page 2 · Cell 9 (5th row, right)</string>
+    <string id="MenuPage1">Page 1</string>
+    <string id="MenuPage2">Page 2</string>
+    <string id="LevelOff">Off (no page 2)</string>
+    <string id="SetBar">Top bar (zone indicator)</string>
+    <string id="BarHr">Heart-rate zones</string>
+    <string id="BarPower">Power zones</string>
+    <string id="BarSpeed">Speed vs average</string>
+    <string id="BarOff">Off</string>
+    <string id="SetZoneFill">Zone colours for heart-rate and power cells</string>
+    <string id="SetFtp">FTP in watts (for power zones)</string>
+    <string id="FtpUnset">Not set</string>
+    <!-- Short titles for the on-device settings menu (the phone titles above are cut off on the Edge). -->
+    <string id="MenuBar">Top bar</string>
+    <string id="MenuCell1">Cell 1: top</string>
+    <string id="MenuCell2">Cell 2: row 2 L</string>
+    <string id="MenuCell3">Cell 3: row 2 R</string>
+    <string id="MenuCell4">Cell 4: row 3 L</string>
+    <string id="MenuCell5">Cell 5: row 3 R</string>
+    <string id="MenuCell6">Cell 6: row 4 L</string>
+    <string id="MenuCell7">Cell 7: row 4 R</string>
+    <string id="MenuCell8">Cell 8: row 5 L</string>
+    <string id="MenuCell9">Cell 9: row 5 R</string>
+    <string id="MenuLevel">Layout (cells)</string>
+    <string id="MenuZoneFill">Zone colours</string>
+    <string id="MenuFtp">FTP (W)</string>
+    <string id="MenuForgetDi2">Forget Di2</string>
+    <string id="SetWindStyle">Wind cell style</string>
+    <string id="WindSimple">Simple</string>
+    <string id="WindStreaks">Blue streaks background</string>
+</strings>

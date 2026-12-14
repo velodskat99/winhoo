@@ -1,0 +1,14 @@
+{
+  "name": "wind-streaks-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Backend for the Wind Streaks Garmin Edge data field (Cloudflare Worker). No runtime dependencies.",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "compare-report": "node scripts/compare-report.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

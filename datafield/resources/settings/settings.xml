@@ -1,0 +1,20 @@
+<settings>
+    <setting propertyKey="@Properties.speedUnit" title="@Strings.SetSpeedUnit">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.UnitAuto</listEntry>
+            <listEntry value="1">@Strings.UnitKmh</listEntry>
+            <listEntry value="2">@Strings.UnitMph</listEntry>
+            <listEntry value="3">@Strings.UnitMs</listEntry>
+            <listEntry value="4">@Strings.UnitKn</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.theme" title="@Strings.SetTheme">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.ThemeBlue</listEntry>
+            <listEntry value="1">@Strings.ThemeDevice</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.showStreaks" title="@Strings.SetStreaks">
+        <settingConfig type="boolean" />
+    </setting>
+</settings>

@@ -1,0 +1,28 @@
+<strings>
+    <string id="AppName">Wind Streaks</string>
+
+    <string id="Head">Headwind</string>
+    <string id="Tail">Tailwind</string>
+    <string id="Cross">Crosswind</string>
+    <string id="Calm">Calm</string>
+    <string id="HeadShort">Head</string>
+    <string id="TailShort">Tail</string>
+    <string id="CrossShort">Cross</string>
+    <string id="FromLeft">from L</string>
+    <string id="FromRight">from R</string>
+    <string id="Gust">gust</string>
+    <string id="Waiting">Waiting for wind data</string>
+    <string id="StartRiding">Start riding</string>
+    <string id="MinAgo">min ago</string>
+    <string id="JustNow">just now</string>
+    <string id="SetSpeedUnit">Wind speed unit</string>
+    <string id="UnitAuto">Device default</string>
+    <string id="UnitKmh">km/h</string>
+    <string id="UnitMph">mph</string>
+    <string id="UnitMs">m/s</string>
+    <string id="UnitKn">knots</string>
+    <string id="SetTheme">Colours</string>
+    <string id="ThemeBlue">Blue streaks</string>
+    <string id="ThemeDevice">Match device</string>
+    <string id="SetStreaks">Show streaks</string>
+</strings>

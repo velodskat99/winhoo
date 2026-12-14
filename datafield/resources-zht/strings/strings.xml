@@ -1,0 +1,28 @@
+<strings>
+    <string id="AppName">風紋</string>
+
+    <string id="Head">逆風</string>
+    <string id="Tail">順風</string>
+    <string id="Cross">側風</string>
+    <string id="Calm">無風</string>
+    <string id="HeadShort">逆</string>
+    <string id="TailShort">順</string>
+    <string id="CrossShort">側</string>
+    <string id="FromLeft">從左</string>
+    <string id="FromRight">從右</string>
+    <string id="Gust">陣風</string>
+    <string id="Waiting">等待風資料</string>
+    <string id="StartRiding">開始騎乘</string>
+    <string id="MinAgo">分鐘前</string>
+    <string id="JustNow">剛剛</string>
+    <string id="SetSpeedUnit">風速單位</string>
+    <string id="UnitAuto">跟隨裝置</string>
+    <string id="UnitKmh">公里/小時</string>
+    <string id="UnitMph">英里/小時</string>
+    <string id="UnitMs">公尺/秒</string>
+    <string id="UnitKn">節</string>
+    <string id="SetTheme">配色</string>
+    <string id="ThemeBlue">藍色風紋</string>
+    <string id="ThemeDevice">跟隨裝置</string>
+    <string id="SetStreaks">顯示風紋</string>
+</strings>

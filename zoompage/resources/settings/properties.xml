@@ -1,0 +1,26 @@
+<properties>
+    <property id="field1" type="number">2</property>
+    <property id="field2" type="number">16</property>
+    <property id="field3" type="number">15</property>
+    <property id="field4" type="number">4</property>
+    <property id="field5" type="number">6</property>
+    <property id="field6" type="number">22</property>
+    <property id="field7" type="number">0</property>
+    <property id="field8" type="number">13</property>
+    <property id="field9" type="number">7</property>
+    <property id="level" type="number">5</property>
+    <property id="p2level" type="number">6</property>
+    <property id="p2field1" type="number">8</property>
+    <property id="p2field2" type="number">7</property>
+    <property id="p2field3" type="number">9</property>
+    <property id="p2field4" type="number">18</property>
+    <property id="p2field5" type="number">24</property>
+    <property id="p2field6" type="number">23</property>
+    <property id="p2field7" type="number">25</property>
+    <property id="p2field8" type="number">13</property>
+    <property id="p2field9" type="number">12</property>
+    <property id="bar" type="number">0</property>
+    <property id="zoneFill" type="boolean">true</property>
+    <property id="ftp" type="number">0</property>
+    <property id="windStyle" type="number">0</property>
+</properties>

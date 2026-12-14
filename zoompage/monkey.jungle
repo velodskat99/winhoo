@@ -1,0 +1,3 @@
+project.manifest = manifest.xml
+# Wind code shared with Wind Streaks lives in ../shared (paths resolve against this file).
+base.sourcePath = $(base.sourcePath);../shared

@@ -1,0 +1,19 @@
+# App signing key: never commit, but keep a backup (store updates must be signed with the same key)
+developer_key.*
+
+# Build output
+datafield/bin/
+
+# Backend local state and secrets
+backend/.wrangler/
+backend/.dev.vars
+node_modules/
+records.jsonl
+zoompage/bin/
+di2probe/bin/
+
+# Plan workspaces, snapshots, memory-probe copies and logs (scratch)
+.superpowers/
+
+# macOS
+.DS_Store

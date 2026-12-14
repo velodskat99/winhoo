@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<!-- Winhoo (formerly WahooWind, and before that the "Zoom Page" working name; folder and class names keep Zoom Page). Data page plus the Wind Streaks page.
+     Same Edge models as Wind Streaks; 540/550 have no touch screen and use the "level" setting (which can also be the wind page). -->
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application id="9d821db5-339f-4d01-b389-2a240063fa79" type="datafield" name="@Strings.AppName" entry="ZoomPageApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="3.2.0">
+        <iq:products>
+            <iq:product id="edge1040"/>
+            <iq:product id="edge1050"/>
+            <iq:product id="edge1060"/>
+            <iq:product id="edge540"/>
+            <iq:product id="edge840"/>
+            <iq:product id="edge550"/>
+            <iq:product id="edge850"/>
+        </iq:products>
+        <iq:permissions>
+            <iq:uses-permission id="Background"/>
+            <iq:uses-permission id="BluetoothLowEnergy"/>
+            <iq:uses-permission id="Communications"/>
+            <iq:uses-permission id="Positioning"/>
+            <iq:uses-permission id="UserProfile"/>
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>eng</iq:language>
+            <iq:language>zht</iq:language>
+        </iq:languages>
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>
